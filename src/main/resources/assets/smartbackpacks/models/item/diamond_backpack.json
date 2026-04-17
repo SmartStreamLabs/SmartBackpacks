@@ -1,0 +1,7 @@
+{
+  "parent": "smartbackpacks:item/backpack",
+  "textures": {
+    "2": "smartbackpacks:item/backpack/diamond_base",
+    "1": "smartbackpacks:item/backpack/overlay"
+  }
+}
